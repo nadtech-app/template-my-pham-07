@@ -1,0 +1,15 @@
+
+    	:root {
+    		--mainColor: #cd2e52;
+        --bg: #fff6f6;
+    		--hover: #eba500;
+    		--gradcolor1: #cd2e52;
+    		--gradcolor2: #cd2e52;
+    		--gradcolor3:#cd2e52;
+    		--price:#ff0000;
+    		--footerbg:#000;
+    		--footertext:#fff;
+    		--footertitle:#cd2e52;
+    		--overlayimg: url(/assets/cdn.hstatic.net/themes/200001097946/1001425205/14/cursor-close.webp);
+    	}
+    
